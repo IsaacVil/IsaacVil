@@ -7,7 +7,7 @@
 Isaac Villalobos Bonilla
 </h1>
 
-**Computer Engineering @ [TEC](https://www.tec.ac.cr/)**
+**Computer Science @ [TEC](https://www.tec.ac.cr/)**
 
 I build backend, data and cloud systems, yeah I know, really original.
 
